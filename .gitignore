@@ -1,0 +1,15 @@
+# Logs
+logs/
+
+# Archives
+*.zip
+
+# Temporary scripts
+test_*.php
+sync_now.php
+create_test_user.php
+delete_test_user.php
+
+# Configuration with secrets
+config.php
+includes/config.php
